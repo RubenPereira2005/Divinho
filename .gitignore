@@ -1,0 +1,12 @@
+# Eclipse build/bin outputs
+build/
+bin/
+.metadata/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
